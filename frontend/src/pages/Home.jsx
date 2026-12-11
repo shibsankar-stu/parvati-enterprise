@@ -1,0 +1,44 @@
+import { useEffect,useState } from 'react';
+import { motion,useReducedMotion } from 'framer-motion';
+import { ArrowRight,Award,BadgeIndianRupee,Headphones,HeartHandshake,PackageCheck,ShieldCheck,MessageCircle,Phone,Mail,Sparkles } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import Hero from '../components/Hero/Hero';
+import SectionHeading from '../components/common/SectionHeading';
+import ProductGrid from '../components/ProductGrid/ProductGrid';
+import { ProductGridSkeleton } from '../components/Loading/ProductSkeleton';
+import { useProducts } from '../context/ProductContext';
+import api from '../services/api';
+import useSEO from '../hooks/useSEO';
+
+const reasons=[
+  {icon:Award,title:'Quality-led catalogue',text:'A focused range of dependable products for everyday cooking.'},
+  {icon:BadgeIndianRupee,title:'Clear pricing',text:'Straightforward prices and product information before you order.'},
+  {icon:Headphones,title:'Human support',text:'Talk directly with a helpful person when you need guidance.'},
+  {icon:ShieldCheck,title:'Secure experience',text:'Protected accounts, server-validated orders and private checkout.'},
+  {icon:PackageCheck,title:'Simple ordering',text:'A clear, mobile-friendly Cash on Delivery checkout experience.'},
+  {icon:HeartHandshake,title:'Customer first',text:'Personal communication from product selection to delivery support.'}
+];
+export default function Home(){
+  useSEO('Rasoiya Kitchen Essentials for Every Home','Discover Rasoiya and Kiran Ganga pressure cookers, cookware, LPG stoves and home essentials from Parvati Enterprise.');
+  const {categories}=useProducts(),reduce=useReducedMotion();
+  const [groups,setGroups]=useState({best:[],newItems:[],featured:[]}),[loading,setLoading]=useState(true);
+  useEffect(()=>{Promise.all([api.get('/products',{params:{bestSeller:true,limit:4}}),api.get('/products',{params:{newArrival:true,limit:4,sort:'newest'}}),api.get('/products',{params:{featured:true,limit:8}})]).then(([a,b,c])=>setGroups({best:Array.isArray(a.data?.products)?a.data.products:[],newItems:Array.isArray(b.data?.products)?b.data.products:[],featured:Array.isArray(c.data?.products)?c.data.products:[]})).catch(()=>setGroups({best:[],newItems:[],featured:[]})).finally(()=>setLoading(false))},[]);
+  const reveal=reduce?{}:{initial:{opacity:0,y:20},whileInView:{opacity:1,y:0},viewport:{once:true,margin:'-60px'}};
+  return <>
+    <Hero/>
+    <section className="container-shell py-20 sm:py-24"><SectionHeading eyebrow="Explore the catalogue" title="Made for every kind of kitchen" description="From everyday cooking to thoughtful home essentials." link="/categories"/>
+      <div className="hide-scrollbar -mx-4 flex snap-x gap-5 overflow-x-auto px-4 pb-5 sm:mx-0 sm:grid sm:grid-cols-2 sm:px-0 md:grid-cols-3 lg:grid-cols-4">{categories.map((category,index)=><motion.div key={category._id} {...reveal} transition={{duration:.55,delay:Math.min(index*.05,.2)}} className="w-[76vw] max-w-[310px] shrink-0 snap-start sm:w-auto"><Link to={`/shop?category=${encodeURIComponent(category.name)}`} className="group block rounded-4xl border border-transparent p-2 transition duration-500 hover:border-saffron-200 hover:bg-white hover:shadow-lift"><div className="image-zoom relative aspect-[4/3.7] overflow-hidden rounded-[1.6rem] bg-cream"><img src={category.image} alt={category.name} className="h-full w-full object-cover"/><div className="absolute inset-0 bg-gradient-to-t from-ink/65 via-transparent to-transparent"/><span className="absolute bottom-4 right-4 grid size-10 place-items-center rounded-full border border-white/30 bg-white/15 text-white backdrop-blur transition duration-300 group-hover:rotate-[-12deg] group-hover:bg-white group-hover:text-ink"><ArrowRight size={16}/></span><h3 className="absolute bottom-4 left-4 max-w-[70%] font-display text-2xl text-white">{category.name}</h3></div></Link></motion.div>)}</div>
+    </section>
+
+    {(loading||groups.best.length>0)&&<section className="border-y border-saffron-100 bg-white/75 py-20 sm:py-24"><div className="container-shell"><SectionHeading eyebrow="Customer favourites" title="Popular picks" description="Explore products highlighted by the Parvati Enterprise team." link="/shop?bestSeller=true"/>{loading?<ProductGridSkeleton count={4}/>:<ProductGrid products={groups.best}/>}</div></section>}
+
+    <section className="container-shell py-20 sm:py-24"><motion.div {...reveal} transition={{duration:.7}} className="luxury-panel rounded-5xl"><div className="relative grid items-center lg:grid-cols-[.92fr_1.08fr]"><div className="p-8 sm:p-12 lg:p-16"><p className="eyebrow text-saffron-400">The Parvati promise</p><h2 className="mt-4 font-display text-4xl leading-tight sm:text-5xl">Products that deserve a place in your home.</h2><p className="mt-6 max-w-lg leading-7 text-stone-400">A focused catalogue, straightforward information and support that stays personal—without unnecessary complexity.</p><Link to="/about" className="btn-accent mt-8">Discover our approach <ArrowRight size={17}/></Link></div><div className="grid grid-cols-2 gap-px bg-stone-700/70">{reasons.map(({icon:Icon,title,text},index)=><motion.div key={title} initial={reduce?false:{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{delay:index*.06}} className="group bg-ink/95 p-5 transition hover:bg-burgundy-900 sm:p-7"><span className="grid size-11 place-items-center rounded-2xl border border-saffron-400/20 bg-saffron-400/10 text-saffron-400 transition group-hover:-translate-y-1 group-hover:bg-saffron-400 group-hover:text-ink"><Icon size={22}/></span><h3 className="mt-4 font-semibold text-white">{title}</h3><p className="mt-2 text-xs leading-5 text-stone-400 sm:text-sm">{text}</p></motion.div>)}</div></div></motion.div></section>
+
+    {(loading||groups.newItems.length>0)&&<section className="bg-cream/70 py-20 sm:py-24"><div className="container-shell"><SectionHeading eyebrow="Freshly added" title="New arrivals" description="Recent additions selected for modern Indian homes." link="/shop?newArrival=true"/>{loading?<ProductGridSkeleton count={4}/>:<ProductGrid products={groups.newItems}/>}</div></section>}
+    {(loading||groups.featured.length>0)&&<section className="container-shell py-20 sm:py-24"><SectionHeading eyebrow="More to discover" title="Featured essentials" link="/shop?featured=true"/>{loading?<ProductGridSkeleton/>:<ProductGrid products={groups.featured}/>}</section>}
+
+    <section className="container-shell py-20"><motion.div {...reveal} transition={{duration:.65}} className="relative overflow-hidden rounded-5xl bg-gradient-to-br from-burgundy-700 via-burgundy-600 to-ink p-8 text-white shadow-lift sm:p-12 lg:p-16"><div className="ambient-orb absolute -right-20 -top-20 size-80 rounded-full border-[50px] border-saffron-300/10"/><div className="absolute -bottom-24 left-1/3 size-72 rounded-full bg-saffron-400/10 blur-3xl"/><div className="relative max-w-2xl"><p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[.22em] text-saffron-300"><Sparkles size={15}/>Personal product guidance</p><h2 className="mt-4 font-display text-4xl sm:text-6xl">Make everyday cooking feel easier.</h2><p className="mt-5 text-burgundy-100">Need help choosing the right size, material or appliance? Talk directly with our team.</p><div className="mt-8 flex flex-wrap gap-3"><Link className="btn-primary bg-white text-ink hover:bg-saffron-50" to="/shop">Explore products <ArrowRight size={17}/></Link><a className="btn-outline border-white/25 bg-white/10 text-white hover:text-ink" href="https://wa.me/919853747839" target="_blank" rel="noopener noreferrer"><MessageCircle size={17}/>WhatsApp us</a></div></div></motion.div></section>
+
+    <section className="container-shell pb-5"><div className="grid gap-4 sm:grid-cols-2"><a href="tel:+919853747839" className="group flex items-center gap-5 rounded-3xl border border-saffron-200/60 bg-white p-6 shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-lift"><span className="grid size-14 place-items-center rounded-2xl bg-burgundy-50 text-burgundy-600 transition group-hover:bg-burgundy-600 group-hover:text-white"><Phone/></span><span><small className="text-stone-500">Prefer to talk?</small><strong className="block font-display text-xl">Call +91 98537 47839</strong></span></a><a href="mailto:shibsankarrdas@gmail.com" className="group flex items-center gap-5 rounded-3xl bg-ink p-6 text-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-lift"><span className="grid size-14 place-items-center rounded-2xl bg-saffron-400/10 text-saffron-400 transition group-hover:bg-saffron-400 group-hover:text-ink"><Mail/></span><span><small className="text-stone-400">Product or order question?</small><strong className="block font-display text-xl">Email our team</strong></span></a></div></section>
+  </>;
+}

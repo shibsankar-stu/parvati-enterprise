@@ -1,0 +1,15 @@
+import Product from '../models/Product.js';
+import User from '../models/User.js';
+import Order from '../models/Order.js';
+import { demoStore } from '../store/demoStore.js';
+
+const dayKey=d=>new Date(d).toISOString().slice(0,10);const monthKey=d=>new Date(d).toISOString().slice(0,7);
+function summarize(products,users,orders){
+  const completed=orders.filter(o=>o.status==='Delivered');const totalSales=completed.reduce((s,o)=>s+o.total,0);const today=dayKey(new Date());const todaySales=completed.filter(o=>dayKey(o.createdAt||o.orderDate)===today).reduce((s,o)=>s+o.total,0);
+  const months={};for(let i=5;i>=0;i--){const d=new Date();d.setMonth(d.getMonth()-i);months[monthKey(d)]={month:d.toLocaleString('en-IN',{month:'short'}),sales:0,orders:0};}orders.forEach(o=>{const k=monthKey(o.createdAt||o.orderDate);if(months[k]){months[k].orders++;if(o.status==='Delivered')months[k].sales+=o.total;}});
+  const statusCounts=['Pending','Confirmed','Processing','Shipped','Delivered','Cancelled'].map(status=>({name:status,value:orders.filter(o=>o.status===status).length}));
+  const cat={};products.forEach(p=>{cat[p.category]=(cat[p.category]||0)+(p.soldCount||0);});
+  return {stats:{totalProducts:products.filter(p=>p.active!==false).length,totalCustomers:users.filter(u=>u.role==='customer').length,totalOrders:orders.length,pendingOrders:orders.filter(o=>['Pending','Confirmed','Processing'].includes(o.status)).length,completedOrders:completed.length,totalSales,todaySales,monthlySales:Object.values(months).at(-1)?.sales||0,lowStock:products.filter(p=>p.active!==false&&p.stockQuantity<=5).length},salesTrend:Object.values(months),orderStatus:statusCounts,categoryPerformance:Object.entries(cat).map(([name,value])=>({name,value})).sort((a,b)=>b.value-a.value),topProducts:[...products].sort((a,b)=>(b.soldCount||0)-(a.soldCount||0)).slice(0,5).map(p=>({name:p.name,sales:p.soldCount||0,revenue:(p.soldCount||0)*p.price})),lowStockProducts:products.filter(p=>p.active!==false&&p.stockQuantity<=5).sort((a,b)=>a.stockQuantity-b.stockQuantity).slice(0,8)};
+}
+export async function dashboard(req,res){if(req.app.locals.demoMode)return res.json({success:true,...summarize(demoStore.products,demoStore.users,demoStore.orders)});const [products,users,orders]=await Promise.all([Product.find().select('name category price stockQuantity active soldCount').lean(),User.find().select('role').lean(),Order.find().lean()]);res.json({success:true,...summarize(products,users,orders)});}
+export async function customers(req,res){let users,orders;if(req.app.locals.demoMode){users=demoStore.users.filter(u=>u.role==='customer');orders=demoStore.orders;}else{[users,orders]=await Promise.all([User.find({role:'customer'}).select('-password -cart -wishlist').sort({createdAt:-1}).lean(),Order.find().select('user total status').lean()]);}const rows=users.map(u=>{const mine=orders.filter(o=>String(o.user)===String(u._id));return {...u,orderCount:mine.length,totalSpending:mine.filter(o=>o.status==='Delivered').reduce((s,o)=>s+o.total,0)};});res.json({success:true,customers:rows});}

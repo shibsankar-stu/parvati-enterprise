@@ -1,0 +1,51 @@
+import test from 'node:test';import assert from 'node:assert/strict';import request from 'supertest';import { createApp } from '../app.js';import { initializeDemoStore } from '../store/demoStore.js';
+await initializeDemoStore();const app=createApp({demoMode:true});
+test('health check reports demo mode',async()=>{const res=await request(app).get('/api/health');assert.equal(res.status,200);assert.equal(res.body.mode,'demo');});
+test('supplied catalogue is loaded as safe drafts and hidden until priced',async()=>{const publicResult=await request(app).get('/api/products?limit=100');assert.equal(publicResult.status,200);assert.equal(publicResult.body.products.length,0);const categories=await request(app).get('/api/categories');assert.equal(categories.status,200);assert.equal(categories.body.categories.length,8);});
+test('customer can authenticate and cannot access admin',async()=>{const login=await request(app).post('/api/auth/login').send({email:'aditi@example.com',password:'Customer@123'});assert.equal(login.status,200);const cookie=login.headers['set-cookie'];const admin=await request(app).get('/api/admin/dashboard').set('Cookie',cookie);assert.equal(admin.status,403);});
+test('admin can access live dashboard statistics',async()=>{const login=await request(app).post('/api/auth/admin/login').send({email:'admin@parvatienterprise.in',password:'Admin@12345'});const res=await request(app).get('/api/admin/dashboard').set('Cookie',login.headers['set-cookie']);assert.equal(res.status,200);assert.equal(res.body.stats.totalProducts,0);const catalog=await request(app).get('/api/admin/products?limit=100').set('Cookie',login.headers['set-cookie']);assert.equal(catalog.status,200);assert.equal(catalog.body.products.filter(p=>p.sourceCatalog==='Rasoiya 2026').length,66);});
+test('priced Rasoiya variant can be published, ordered and stock-reduced',async()=>{
+  const admin=request.agent(app);await admin.post('/api/auth/admin/login').send({email:'admin@parvatienterprise.in',password:'Admin@12345'});
+  const listing=await admin.get('/api/admin/products?limit=100');const draft=listing.body.products.find(p=>p.slug==='smart-wrought-aluminium-pressure-cooker');
+  const details=(await admin.get(`/api/admin/products/${draft._id}`)).body.product;
+  const variants=details.variants.map((variant,index)=>({...variant,price:899+index*200,originalPrice:1099+index*200,stockQuantity:5,active:true}));
+  const published=await admin.put(`/api/admin/products/${draft._id}`).send({...details,variants,active:true});assert.equal(published.status,200);
+  const chosen=published.body.product.variants[0],stock=chosen.stockQuantity;
+  const customer=request.agent(app);await customer.post('/api/auth/login').send({email:'rahul@example.com',password:'Customer@123'});
+  const placed=await customer.post('/api/orders').send({items:[{productId:draft._id,variantId:chosen._id,quantity:1}],shippingAddress:{fullName:'Rahul Das',phone:'9876543210',email:'rahul@example.com',address:'41 Garia Main Road',city:'Kolkata',state:'West Bengal',pincode:'700084'}});
+  assert.equal(placed.status,201);assert.match(placed.body.order.orderId,/^PE-\d{8}-[A-Z0-9]{4}$/);assert.equal(placed.body.order.items[0].variantLabel,chosen.label);assert.equal(placed.body.order.items[0].price,chosen.price);assert.equal(placed.body.order.paymentStatus,'pending');
+  const after=await customer.get(`/api/products/${draft._id}`);assert.equal(after.body.product.variants[0].stockQuantity,stock-1);
+  const history=await customer.get('/api/orders');assert.ok(history.body.orders.some(order=>order.orderId===placed.body.order.orderId));
+});
+test('admin product CRUD APIs are protected and functional',async()=>{
+  const agent=request.agent(app);
+  await agent.post('/api/auth/admin/login').send({email:'admin@parvatienterprise.in',password:'Admin@12345'});
+  const payload={name:'Test Kitchen Tool',shortDescription:'A test product for API verification.',description:'A complete test product used to verify protected catalogue management.',price:0,originalPrice:0,discountPercentage:0,category:'Kitchen Accessories',brand:'Parvati Select',stockQuantity:0,images:['/images/category-accessories.jpg'],variants:[{label:'Small',price:399,originalPrice:499,stockQuantity:3,active:true},{label:'Large',price:599,originalPrice:699,stockQuantity:4,active:true}],specifications:{Material:'Steel'},features:['Durable'],tags:['test'],featured:false,bestSeller:false,newArrival:true,active:true};
+  const created=await agent.post('/api/admin/products').send(payload);
+  assert.equal(created.status,201);assert.match(created.body.product.sku,/^PE-[A-Z0-9]+-[A-Z0-9]+-[A-F0-9]{4}$/);assert.ok(created.body.product.variants.every(v=>v.sku.startsWith(`${created.body.product.sku}-V`)));assert.equal(created.body.product.price,399);assert.equal(created.body.product.stockQuantity,7);
+  const id=created.body.product._id;
+  const variants=created.body.product.variants.map(v=>v.label==='Small'?{...v,price:349}:v);
+  const updated=await agent.put(`/api/admin/products/${id}`).send({...payload,variants});
+  assert.equal(updated.status,200);assert.equal(updated.body.product.price,349);const small=updated.body.product.variants.find(v=>v.label==='Small');assert.equal(small.price,349);
+  const customer=request.agent(app);await customer.post('/api/auth/login').send({email:'aditi@example.com',password:'Customer@123'});
+  const ordered=await customer.post('/api/orders').send({items:[{productId:id,variantId:small._id,quantity:1}],shippingAddress:{fullName:'Aditi Sen',phone:'9830012345',email:'aditi@example.com',address:'18 Lake Road Kolkata',city:'Kolkata',state:'West Bengal',pincode:'700029'}});
+  assert.equal(ordered.status,201);assert.equal(ordered.body.order.items[0].variantLabel,'Small');assert.equal(ordered.body.order.items[0].price,349);
+  const afterOrder=await customer.get(`/api/products/${id}`);assert.equal(afterOrder.body.product.stockQuantity,6);assert.equal(afterOrder.body.product.variants.find(v=>v.label==='Small').stockQuantity,2);
+  const removed=await agent.delete(`/api/admin/products/${id}`);
+  assert.equal(removed.status,200);
+});
+test('preview token fallback authenticates when the Arena proxy drops cookies and Authorization',async()=>{
+  const login=await request(app).post('/api/auth/login').send({email:'aditi@example.com',password:'Customer@123'});
+  assert.equal(login.status,200);
+  assert.ok(login.body.previewToken);
+  const profile=await request(app).put('/api/users/profile').send({name:'Aditi Sen',phone:'9830012345',_previewToken:login.body.previewToken});
+  assert.equal(profile.status,200);
+  const orders=await request(app).get('/api/orders').query({_previewToken:login.body.previewToken});
+  assert.equal(orders.status,200);
+});
+test('authenticated user can securely change password',async()=>{
+  const agent=request.agent(app);await agent.post('/api/auth/login').send({email:'mita@example.com',password:'Customer@123'});
+  const weak=await agent.post('/api/auth/change-password').send({currentPassword:'Customer@123',newPassword:'short'});assert.equal(weak.status,422);
+  const changed=await agent.post('/api/auth/change-password').send({currentPassword:'Customer@123',newPassword:'Stronger@Password123'});assert.equal(changed.status,200);
+  const login=await request(app).post('/api/auth/login').send({email:'mita@example.com',password:'Stronger@Password123'});assert.equal(login.status,200);
+});

@@ -1,0 +1,1 @@
+import { Router } from 'express';import { listCategories } from '../controllers/categoryController.js';const router=Router();router.get('/',(_req,res,next)=>{res.set('Cache-Control','public, max-age=300, stale-while-revalidate=600');next();},listCategories);export default router;

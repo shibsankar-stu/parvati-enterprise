@@ -1,0 +1,15 @@
+import { Router } from 'express';
+import { body } from 'express-validator';
+import { register,login,adminLogin,changePassword,logout,me } from '../controllers/authController.js';
+import { protect,optionalAuth } from '../middleware/authMiddleware.js';
+import { validate } from '../middleware/validate.js';
+import { authLimiter } from '../middleware/rateLimitMiddleware.js';
+const router=Router();
+const email=body('email').isEmail().normalizeEmail().withMessage('Enter a valid email address.');
+const password=body('password').isLength({min:8,max:72}).withMessage('Password must be 8–72 characters.');
+router.post('/register',authLimiter,[body('name').trim().isLength({min:2,max:80}),email,body('phone').optional({checkFalsy:true}).matches(/^[6-9]\d{9}$/).withMessage('Enter a valid 10-digit mobile number.'),password],validate,register);
+router.post('/login',authLimiter,[email,password],validate,login);
+router.post('/admin/login',authLimiter,[email,password],validate,adminLogin);
+router.post('/change-password',authLimiter,protect,[body('currentPassword').isLength({min:8,max:72}),body('newPassword').isLength({min:12,max:72}).matches(/[a-z]/).matches(/[A-Z]/).matches(/\d/).matches(/[^A-Za-z0-9]/).withMessage('New password must be at least 12 characters and include uppercase, lowercase, number and symbol.')],validate,changePassword);
+router.post('/logout',logout);router.get('/me',optionalAuth,me);
+export default router;

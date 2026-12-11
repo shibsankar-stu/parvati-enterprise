@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /orders
+Disallow: /checkout
+Sitemap: https://parvatienterprise.in/sitemap.xml

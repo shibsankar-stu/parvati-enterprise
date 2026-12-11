@@ -1,0 +1,9 @@
+{
+  "name": "Parvati Enterprise",
+  "short_name": "Parvati",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFCF7",
+  "theme_color": "#211E1A",
+  "icons": []
+}

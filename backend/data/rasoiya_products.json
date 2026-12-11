@@ -1,0 +1,2386 @@
+{
+  "company": {
+    "name": "Rasoiya Home Kraft Pvt. Ltd.",
+    "brands": [
+      "Rasoiya",
+      "Kiran Ganga"
+    ],
+    "address": "#46 Pipeline Road, Kaggalipura Road, Kanakapura Main Road, Bangalore - 560 082",
+    "phone": [
+      "90086 66640",
+      "76250 01235",
+      "76250 01238"
+    ],
+    "email": [
+      "info@rasoiyaindia.com",
+      "sales.mci@rasoiyaindia.com"
+    ],
+    "website": "www.rasoiyaindia.com",
+    "tagline": "The easy way to PERFECT COOKING",
+    "madeIn": "India",
+    "alsoOn": [
+      "Amazon",
+      "Flipkart"
+    ],
+    "established": 2013
+  },
+  "categories": [
+    "Accessories",
+    "Combo Offers",
+    "Hot Pots",
+    "LPG Stoves",
+    "Non-Stick Cookware",
+    "Pressure Cookers",
+    "Small Appliances",
+    "Stainless Steel Cookware"
+  ],
+  "totalProducts": 66,
+  "note": "Price/MRP/images are not in the catalogue - fill these in yourself.",
+  "products": [
+    {
+      "id": "smart-wrought-aluminium-pressure-cooker",
+      "name": "Smart Wrought Aluminium Pressure Cooker",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Aluminium Outer Lid",
+      "series": "Smart",
+      "material": "Wrought Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "1.5 L",
+          "capacityLitres": 1.5
+        },
+        {
+          "label": "2 L",
+          "capacityLitres": 2
+        },
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        },
+        {
+          "label": "7.5 L",
+          "capacityLitres": 7.5
+        },
+        {
+          "label": "10 L",
+          "capacityLitres": 10
+        },
+        {
+          "label": "12 L",
+          "capacityLitres": 12
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": false,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "classic-aluminium-pressure-cooker-outer-lid-induction-base",
+      "name": "Classic Aluminium Pressure Cooker Outer Lid Induction Base",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Aluminium Outer Lid",
+      "series": "Classic",
+      "material": "Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "1.5 L",
+          "capacityLitres": 1.5
+        },
+        {
+          "label": "2 L",
+          "capacityLitres": 2
+        },
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "Induction base"
+      ],
+      "inductionCompatible": true,
+      "notes": "Compatible with induction & LPG stove",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-wrought-aluminium-pressure-cooker",
+      "name": "Plus Wrought Aluminium Pressure Cooker",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Aluminium Outer Lid",
+      "series": "Plus",
+      "material": "Wrought Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        },
+        {
+          "label": "7.5 L",
+          "capacityLitres": 7.5
+        },
+        {
+          "label": "10 L",
+          "capacityLitres": 10
+        },
+        {
+          "label": "12 L",
+          "capacityLitres": 12
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Dual safety valve (non-fusing additional safety valve)",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": false,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "classic-svachh-aluminium-pressure-cooker",
+      "name": "Classic Svachh Aluminium Pressure Cooker",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Aluminium Svachh Outer Lid",
+      "series": "Classic Svachh",
+      "material": "Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3.5 L",
+          "capacityLitres": 3.5
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": false,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "wrought-aluminium-pressure-pan-junior",
+      "name": "Wrought Aluminium Pressure Pan - Junior",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Pressure Pan",
+      "series": "Plus / Smart",
+      "material": "Wrought Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "Junior"
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "ISO Certified",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": "Catalogue spelling 'Preassure Pan'; capacity range 3.5-6 L per company profile",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "wrought-aluminium-pressure-pan-senior",
+      "name": "Wrought Aluminium Pressure Pan - Senior",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Pressure Pan",
+      "series": "Plus / Smart",
+      "material": "Wrought Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "Senior"
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "ISO Certified",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": "Has additional side handle",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "classic-aluminium-inner-lid-pressure-cooker",
+      "name": "Classic Aluminium Inner Lid Pressure Cooker",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Aluminium Inner Lid",
+      "series": "Classic",
+      "material": "Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 L",
+          "capacityLitres": 2
+        },
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993",
+        "ISO Certified"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "classic-aluminium-inner-lid-pressure-cooker-induction-base",
+      "name": "Classic Aluminium Inner Lid Pressure Cooker Induction Base",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Aluminium Inner Lid",
+      "series": "Classic",
+      "material": "Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 L",
+          "capacityLitres": 2
+        },
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "Induction base"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-aluminium-inner-lid-handi-pressure-cooker-induction-base",
+      "name": "Cresta Aluminium Inner Lid Handi Pressure Cooker Induction Base",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Aluminium Inner Lid Handi",
+      "series": "Cresta",
+      "material": "Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "ISO Certified"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "Induction base"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-tri-ply-pressure-cooker",
+      "name": "Cresta Tri-Ply Pressure Cooker",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Stainless Steel & Tri-Ply",
+      "series": "Cresta",
+      "material": "Tri-Ply (18/10 SS inner + Aluminium core + 18/0 SS outer)",
+      "type": "single",
+      "variants": [
+        {
+          "label": "1.5 L",
+          "capacityLitres": 1.5
+        },
+        {
+          "label": "2 L",
+          "capacityLitres": 2
+        },
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Smart spillage control (dripless design)",
+        "Stainless steel screws (SS 202 grade, non-magnetic, non-rustable; double screws for 2-5 L)",
+        "Compatible with induction & LPG stove",
+        "Tri-ply edge to edge: even heat, no hot spots"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "spectra-dripless-stainless-steel-pressure-cooker",
+      "name": "Spectra Dripless Stainless Steel Pressure Cooker",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Stainless Steel & Tri-Ply",
+      "series": "Spectra Dripless",
+      "material": "Stainless Steel (sandwich bottom)",
+      "type": "single",
+      "variants": [
+        {
+          "label": "1.5 L",
+          "capacityLitres": 1.5
+        },
+        {
+          "label": "2 L",
+          "capacityLitres": 2
+        },
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Smart spillage control (dripless design)",
+        "Stainless steel screws (SS 202 grade, non-magnetic, non-rustable; double screws for 2-5 L)",
+        "5.6mm thick stainless steel sandwich bottom - heats evenly, cooks faster, no hot spots"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-tri-ply-combo-pack-pressure-cooker-5l-3l-2l",
+      "name": "Cresta Tri-Ply Combo Pack Pressure Cooker (5L + 3L + 2L)",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Pressure Cooker Combos",
+      "series": "Cresta",
+      "material": "Tri-Ply",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "5L + 3L + 2L"
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Smart spillage control (dripless design)",
+        "Stainless steel screws (SS 202 grade, non-magnetic, non-rustable; double screws for 2-5 L)",
+        "Compatible with induction & LPG stove"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "spectra-dripless-super-combo-pack-pressure-cooker-5l-3l-2l",
+      "name": "Spectra Dripless Super Combo Pack Pressure Cooker (5L + 3L + 2L)",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Pressure Cooker Combos",
+      "series": "Spectra Dripless",
+      "material": "Stainless Steel",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "5L + 3L + 2L"
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Smart spillage control (dripless design)",
+        "Stainless steel screws (SS 202 grade, non-magnetic, non-rustable; double screws for 2-5 L)",
+        "5.6mm sandwich bottom"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-commercial-aluminium-pressure-cooker",
+      "name": "Cresta Commercial Aluminium Pressure Cooker",
+      "brand": "Rasoiya",
+      "category": "Pressure Cookers",
+      "subCategory": "Commercial",
+      "series": "Cresta Commercial",
+      "material": "Aluminium",
+      "type": "single",
+      "variants": [
+        {
+          "label": "18 L",
+          "capacityLitres": 18
+        },
+        {
+          "label": "22 L",
+          "capacityLitres": 22
+        },
+        {
+          "label": "28 L",
+          "capacityLitres": 28
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": "For commercial / hotel / canteen use",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "wrought-aluminium-pressure-cooker-combo-3l-cooker-2l-pan",
+      "name": "Wrought Aluminium Pressure Cooker Combo - 3L Cooker + 2L Pan",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Pressure Cooker Combos",
+      "series": "",
+      "material": "Wrought Aluminium",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "3L Cooker + 2L Pan with common lid"
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "wrought-aluminium-pressure-cooker-combo-5l-cooker-3l-pan",
+      "name": "Wrought Aluminium Pressure Cooker Combo - 5L Cooker + 3L Pan",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Pressure Cooker Combos",
+      "series": "",
+      "material": "Wrought Aluminium",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "5L Cooker + 3L Pan with common lid"
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "wrought-aluminium-pressure-cooker-combo-5l-3l-cooker-2l-pan",
+      "name": "Wrought Aluminium Pressure Cooker Combo - 5L + 3L Cooker + 2L Pan",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Pressure Cooker Combos",
+      "series": "",
+      "material": "Wrought Aluminium",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "5L + 3L Cooker + 2L Pan with common lid"
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "pressure-cooker-non-stick-combo-3-piece-5l-cooker-200mm-appachetty-250mm-tawa",
+      "name": "Pressure Cooker & Non-Stick Combo - 3 Piece (5L Cooker + 200mm Appachetty + 250mm Tawa)",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Cooker + Non-Stick Combos",
+      "series": "",
+      "material": "Aluminium / Non-Stick",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "3 Piece"
+        }
+      ],
+      "warranty": "5 Years (cooker)",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "pressure-cooker-combo-3-piece-5l-3l-cooker-idli-stand-with-common-lid",
+      "name": "Pressure Cooker Combo - 3 Piece (5L + 3L Cooker + Idli Stand with Common Lid)",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Cooker + Non-Stick Combos",
+      "series": "",
+      "material": "Aluminium",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "3 Piece"
+        }
+      ],
+      "warranty": "5 Years",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "pressure-cooker-non-stick-combo-4-piece-5l-3l-cooker-240mm-fry-pan-250mm-tawa",
+      "name": "Pressure Cooker & Non-Stick Combo - 4 Piece (5L + 3L Cooker + 240mm Fry Pan + 250mm Tawa)",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Cooker + Non-Stick Combos",
+      "series": "",
+      "material": "Aluminium / Non-Stick",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "4 Piece"
+        }
+      ],
+      "warranty": "5 Years (cooker)",
+      "certifications": [
+        "IS 2347",
+        "CM/L-6200126993"
+      ],
+      "features": [
+        "Backlit fine grip handle",
+        "Safety valve",
+        "Anti-bulge base",
+        "Easy lifting handle",
+        "High quality gasket"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-flat-dosa-tawa-250mm",
+      "name": "Non-Stick Flat Dosa Tawa 250mm",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Tawa",
+      "series": "",
+      "material": "Aluminium, multi-layer non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "250mm dia, 3mm thickness",
+          "sizeMm": 250,
+          "thicknessMm": 3
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Backlit fine grip handle",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": true,
+      "notes": "Also available in induction base",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-flat-dosa-tawa-280mm",
+      "name": "Non-Stick Flat Dosa Tawa 280mm",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Tawa",
+      "series": "",
+      "material": "Aluminium, multi-layer non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "280mm dia, 2.6mm",
+          "sizeMm": 280,
+          "thicknessMm": 2.6
+        },
+        {
+          "label": "280mm dia, 3mm",
+          "sizeMm": 280,
+          "thicknessMm": 3
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Backlit fine grip handle",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": true,
+      "notes": "Also available in induction base",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-concave-tawa-280mm",
+      "name": "Non-Stick Concave Tawa 280mm",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Tawa",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "280mm dia, 3mm",
+          "sizeMm": 280,
+          "thicknessMm": 3
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-flat-dosa-tawa-280mm-heavy-4-5mm",
+      "name": "Non-Stick Flat Dosa Tawa 280mm Heavy (4 & 5mm)",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Tawa",
+      "series": "",
+      "material": "Aluminium, non-stick (textured coating)",
+      "type": "single",
+      "variants": [
+        {
+          "label": "280mm dia, 4mm",
+          "sizeMm": 280,
+          "thicknessMm": 4
+        },
+        {
+          "label": "280mm dia, 5mm",
+          "sizeMm": 280,
+          "thicknessMm": 5
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-flat-dosa-tawa-300mm",
+      "name": "Non-Stick Flat Dosa Tawa 300mm",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Tawa",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "300mm dia, 4mm",
+          "sizeMm": 300,
+          "thicknessMm": 4
+        },
+        {
+          "label": "300mm dia, 5mm",
+          "sizeMm": 300,
+          "thicknessMm": 5
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-square-pathri-tawa-with-edge",
+      "name": "Non-Stick Square Pathri Tawa with Edge",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Pathri Tawa",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "4mm",
+          "thicknessMm": 4
+        },
+        {
+          "label": "5mm",
+          "thicknessMm": 5
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality aluminium",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated",
+        "Cooks faster"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-round-pathri-tawa-with-edge",
+      "name": "Non-Stick Round Pathri Tawa with Edge",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Pathri Tawa",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "4mm",
+          "thicknessMm": 4
+        },
+        {
+          "label": "5mm",
+          "thicknessMm": 5
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality aluminium",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated",
+        "Cooks faster"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-square-pathri-tawa-without-edge",
+      "name": "Non-Stick Square Pathri Tawa without Edge",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Pathri Tawa",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "4mm",
+          "thicknessMm": 4
+        },
+        {
+          "label": "5mm",
+          "thicknessMm": 5
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality aluminium",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated",
+        "Cooks faster"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-round-pathri-tawa-without-edge",
+      "name": "Non-Stick Round Pathri Tawa without Edge",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Pathri Tawa",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "4mm",
+          "thicknessMm": 4
+        },
+        {
+          "label": "5mm",
+          "thicknessMm": 5
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality aluminium",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated",
+        "Cooks faster"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-fry-pan-with-glass-lid",
+      "name": "Non-Stick Fry Pan with Glass Lid",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Fry Pan",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "240mm",
+          "sizeMm": 240
+        },
+        {
+          "label": "280mm",
+          "sizeMm": 280
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": true,
+      "notes": "3mm thickness; also available in induction base",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-kadai-with-glass-lid",
+      "name": "Non-Stick Kadai with Glass Lid",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Kadai",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "240mm",
+          "sizeMm": 240
+        },
+        {
+          "label": "280mm",
+          "sizeMm": 280
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": true,
+      "notes": "3mm thickness; also available in induction base",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-panniyarakal-paniyaram-pan",
+      "name": "Non-Stick Panniyarakal (Paniyaram Pan)",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Paniyaram / Appachatti",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "11 pits"
+        },
+        {
+          "label": "12 pits"
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": null,
+      "notes": "Also available without lid",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-appachatti",
+      "name": "Non-Stick Appachatti",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Paniyaram / Appachatti",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "single",
+      "variants": [
+        {
+          "label": "200mm",
+          "sizeMm": 200
+        },
+        {
+          "label": "240mm",
+          "sizeMm": 240
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": null,
+      "notes": "With steel lid",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-combo-4-pcs-set-240mm-kadai-240mm-fry-pan-280mm-tawa-common-lid",
+      "name": "Non-Stick Combo - 4 Pcs Set (240mm Kadai + 240mm Fry Pan + 280mm Tawa & Common Lid)",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Non-Stick Sets",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "4 Pcs Set"
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "non-stick-combo-3-pcs-set-280mm-tawa-240mm-fry-pan-common-lid",
+      "name": "Non-Stick Combo - 3 Pcs Set (280mm Tawa + 240mm Fry Pan & Common Lid)",
+      "brand": "Rasoiya",
+      "category": "Combo Offers",
+      "subCategory": "Non-Stick Sets",
+      "series": "",
+      "material": "Aluminium, non-stick",
+      "type": "combo",
+      "variants": [
+        {
+          "label": "3 Pcs Set"
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-stainless-steel-tri-ply-kadai",
+      "name": "Cresta Stainless Steel Tri-Ply Kadai",
+      "brand": "Rasoiya",
+      "category": "Stainless Steel Cookware",
+      "subCategory": "Kadai",
+      "series": "Cresta",
+      "material": "Tri-Ply Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "240mm",
+          "sizeMm": 240
+        },
+        {
+          "label": "280mm",
+          "sizeMm": 280
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "SS rivets and brackets",
+        "Compatible with induction & LPG stove",
+        "Tri-ply edge to edge"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-stainless-steel-tri-ply-fry-pan",
+      "name": "Cresta Stainless Steel Tri-Ply Fry Pan",
+      "brand": "Rasoiya",
+      "category": "Stainless Steel Cookware",
+      "subCategory": "Fry Pan",
+      "series": "Cresta",
+      "material": "Tri-Ply Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "240mm",
+          "sizeMm": 240
+        },
+        {
+          "label": "280mm",
+          "sizeMm": 280
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "SS rivets and brackets",
+        "Compatible with induction & LPG stove",
+        "Tri-ply edge to edge"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-stainless-steel-tri-ply-tope-set",
+      "name": "Cresta Stainless Steel Tri-Ply Tope Set",
+      "brand": "Rasoiya",
+      "category": "Stainless Steel Cookware",
+      "subCategory": "Tope Set",
+      "series": "Cresta",
+      "material": "Tri-Ply Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "Set, 1 L to 8 L"
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "SS rivets and brackets",
+        "Compatible with induction & LPG stove",
+        "Tri-ply edge to edge"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-stainless-steel-tri-ply-concave-tawa-280mm",
+      "name": "Cresta Stainless Steel Tri-Ply Concave Tawa 280mm",
+      "brand": "Rasoiya",
+      "category": "Stainless Steel Cookware",
+      "subCategory": "Tawa",
+      "series": "Cresta",
+      "material": "Tri-Ply Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "280mm",
+          "sizeMm": 280
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "SS rivets and brackets",
+        "Compatible with induction & LPG stove",
+        "Tri-ply edge to edge"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "cresta-stainless-steel-tri-ply-idli-cooker",
+      "name": "Cresta Stainless Steel Tri-Ply Idli Cooker",
+      "brand": "Rasoiya",
+      "category": "Stainless Steel Cookware",
+      "subCategory": "Idli Cooker",
+      "series": "Cresta",
+      "material": "Tri-Ply Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3 Plate (2 plates x 4 cavities + 1 plate x 5 cavities)"
+        },
+        {
+          "label": "4 Plate"
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "SS rivets and brackets",
+        "Compatible with induction & LPG stove",
+        "Tri-ply edge to edge"
+      ],
+      "inductionCompatible": true,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-non-stick-biryani-pot-with-glass-lid",
+      "name": "Plus Non-Stick Biryani Pot with Glass Lid",
+      "brand": "Rasoiya",
+      "category": "Non-Stick Cookware",
+      "subCategory": "Biryani Pot",
+      "series": "Plus",
+      "material": "Aluminium, non-stick, 3mm",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3 L",
+          "capacityLitres": 3
+        },
+        {
+          "label": "5 L",
+          "capacityLitres": 5
+        },
+        {
+          "label": "8 L",
+          "capacityLitres": 8
+        },
+        {
+          "label": "12 L",
+          "capacityLitres": 12
+        }
+      ],
+      "warranty": "1 Year",
+      "certifications": [],
+      "features": [
+        "Quality glass lid",
+        "Easy lifting handle",
+        "Anti-bulge base",
+        "Multi-layer coated",
+        "3mm thickness",
+        "Eco friendly"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "smart-single-burner-stainless-steel-lpg-stove",
+      "name": "Smart Single Burner Stainless Steel LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Stainless Steel LPG Stove",
+      "series": "Smart",
+      "material": "Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "1 Burner",
+          "burners": 1
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Ergonomic knobs block",
+        "Strong pan supports",
+        "Stainless steel body & nubs",
+        "Cooks faster"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "smart-2-burner-stainless-steel-lpg-stove",
+      "name": "Smart 2 Burner Stainless Steel LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Stainless Steel LPG Stove",
+      "series": "Smart",
+      "material": "Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 Burner",
+          "burners": 2
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Ergonomic knobs block",
+        "Strong pan supports",
+        "Stainless steel body & nubs",
+        "Cooks faster"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-2-burner-stainless-steel-lpg-stove",
+      "name": "Plus 2 Burner Stainless Steel LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Stainless Steel LPG Stove",
+      "series": "Plus",
+      "material": "Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 Burner",
+          "burners": 2
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Ergonomic knobs block",
+        "Strong pan supports",
+        "Stainless steel body & nubs",
+        "Cooks faster"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-3-burner-stainless-steel-lpg-stove",
+      "name": "Plus 3 Burner Stainless Steel LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Stainless Steel LPG Stove",
+      "series": "Plus",
+      "material": "Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3 Burner",
+          "burners": 3
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Ergonomic knobs block",
+        "Strong pan supports",
+        "Stainless steel body & nubs",
+        "Cooks faster"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "spectra-2-burner-stainless-steel-lpg-stove",
+      "name": "Spectra 2 Burner Stainless Steel LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Stainless Steel LPG Stove",
+      "series": "Spectra",
+      "material": "Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 Burner",
+          "burners": 2
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Ergonomic knobs block",
+        "Strong pan supports",
+        "Stainless steel body & nubs",
+        "Cooks faster",
+        "Jumbo burner (extra big)"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "spectra-3-burner-stainless-steel-lpg-stove",
+      "name": "Spectra 3 Burner Stainless Steel LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Stainless Steel LPG Stove",
+      "series": "Spectra",
+      "material": "Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3 Burner",
+          "burners": 3
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Ergonomic knobs block",
+        "Strong pan supports",
+        "Stainless steel body & nubs",
+        "Cooks faster",
+        "Jumbo burner (extra big)"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "spectra-4-burner-stainless-steel-lpg-stove",
+      "name": "Spectra 4 Burner Stainless Steel LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Stainless Steel LPG Stove",
+      "series": "Spectra",
+      "material": "Stainless Steel",
+      "type": "single",
+      "variants": [
+        {
+          "label": "4 Burner",
+          "burners": 4
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Ergonomic knobs block",
+        "Strong pan supports",
+        "Stainless steel body & nubs",
+        "Cooks faster",
+        "Jumbo burner (extra big)"
+      ],
+      "inductionCompatible": null,
+      "notes": "Catalogue labels this as '2 Burner' but the image shows 4 burners - please verify",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "smart-mini-2-burner-glass-cooktop-lpg-stove",
+      "name": "Smart Mini 2 Burner Glass Cooktop LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Glass Cooktop LPG Stove",
+      "series": "Smart",
+      "material": "Toughened Glass",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 Burner",
+          "burners": 2
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Strong pan supports",
+        "Ergonomic knobs block",
+        "Toughened thick black glass",
+        "Blue flame"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-2-burner-glass-cooktop-lpg-stove",
+      "name": "Plus 2 Burner Glass Cooktop LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Glass Cooktop LPG Stove",
+      "series": "Plus",
+      "material": "Toughened Glass",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 Burner",
+          "burners": 2
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Strong pan supports",
+        "Ergonomic knobs block",
+        "Toughened thick black glass",
+        "Blue flame"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-3-burner-glass-cooktop-lpg-stove",
+      "name": "Plus 3 Burner Glass Cooktop LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Glass Cooktop LPG Stove",
+      "series": "Plus",
+      "material": "Toughened Glass",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3 Burner",
+          "burners": 3
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Strong pan supports",
+        "Ergonomic knobs block",
+        "Toughened thick black glass",
+        "Blue flame"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-4-burner-glass-cooktop-lpg-stove",
+      "name": "Plus 4 Burner Glass Cooktop LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Glass Cooktop LPG Stove",
+      "series": "Plus",
+      "material": "Toughened Glass",
+      "type": "single",
+      "variants": [
+        {
+          "label": "4 Burner",
+          "burners": 4
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Strong pan supports",
+        "Ergonomic knobs block",
+        "Toughened thick black glass",
+        "Blue flame"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "smart-mini-2-burner-colour-glass-cooktop-lpg-stove",
+      "name": "Smart Mini 2 Burner Colour Glass Cooktop LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Colour Glass Cooktop LPG Stove",
+      "series": "Smart",
+      "material": "Toughened Glass (printed)",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 Burner",
+          "burners": 2
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Strong pan supports",
+        "Ergonomic knobs block",
+        "Toughened thick black glass",
+        "Blue flame"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-2-burner-colour-glass-cooktop-lpg-stove",
+      "name": "Plus 2 Burner Colour Glass Cooktop LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Colour Glass Cooktop LPG Stove",
+      "series": "Plus",
+      "material": "Toughened Glass (printed)",
+      "type": "single",
+      "variants": [
+        {
+          "label": "2 Burner",
+          "burners": 2
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Strong pan supports",
+        "Ergonomic knobs block",
+        "Toughened thick black glass",
+        "Blue flame"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-3-burner-colour-glass-cooktop-lpg-stove",
+      "name": "Plus 3 Burner Colour Glass Cooktop LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Colour Glass Cooktop LPG Stove",
+      "series": "Plus",
+      "material": "Toughened Glass (printed)",
+      "type": "single",
+      "variants": [
+        {
+          "label": "3 Burner",
+          "burners": 3
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Strong pan supports",
+        "Ergonomic knobs block",
+        "Toughened thick black glass",
+        "Blue flame"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-4-burner-colour-glass-cooktop-lpg-stove",
+      "name": "Plus 4 Burner Colour Glass Cooktop LPG Stove",
+      "brand": "Rasoiya",
+      "category": "LPG Stoves",
+      "subCategory": "Colour Glass Cooktop LPG Stove",
+      "series": "Plus",
+      "material": "Toughened Glass (printed)",
+      "type": "single",
+      "variants": [
+        {
+          "label": "4 Burner",
+          "burners": 4
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "IS 4246",
+        "CM/L-6500053411",
+        "Saves up to 30% gas"
+      ],
+      "features": [
+        "Fuel efficient brass burner",
+        "Strong pan supports",
+        "Ergonomic knobs block",
+        "Toughened thick black glass",
+        "Blue flame"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-mixer-grinder-1200w",
+      "name": "Plus Mixer Grinder 1200W",
+      "brand": "Rasoiya",
+      "category": "Small Appliances",
+      "subCategory": "Mixer Grinder",
+      "series": "Plus",
+      "material": "Stainless Steel jars",
+      "type": "single",
+      "variants": [
+        {
+          "label": "1200 Watts",
+          "watts": 1200,
+          "jars": 3
+        }
+      ],
+      "warranty": "3 Years",
+      "certifications": [],
+      "features": [
+        "1200W turbo motor",
+        "Advanced energy efficient motor (EEM)",
+        "100% copper motor"
+      ],
+      "inductionCompatible": null,
+      "notes": "Jar count not stated in catalogue image (3 jars shown)",
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "smart-mixer-grinder-500w",
+      "name": "Smart Mixer Grinder 500W",
+      "brand": "Rasoiya",
+      "category": "Small Appliances",
+      "subCategory": "Mixer Grinder",
+      "series": "Smart",
+      "material": "Stainless Steel jars",
+      "type": "single",
+      "variants": [
+        {
+          "label": "500 Watts, 3 SS Jars",
+          "watts": 500,
+          "jars": 3
+        }
+      ],
+      "warranty": "12 Months",
+      "certifications": [
+        "ISI"
+      ],
+      "features": [
+        "Specially designed handle",
+        "Safety lock",
+        "Anti-bulge base",
+        "Very efficient",
+        "Good grade rubber grip",
+        "100% copper motor"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "classic-mixer-grinder-750w-3-jars",
+      "name": "Classic Mixer Grinder 750W - 3 Jars",
+      "brand": "Rasoiya",
+      "category": "Small Appliances",
+      "subCategory": "Mixer Grinder",
+      "series": "Classic",
+      "material": "Stainless Steel jars",
+      "type": "single",
+      "variants": [
+        {
+          "label": "750 Watts, 3 SS Jars",
+          "watts": 750,
+          "jars": 3
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "ISI"
+      ],
+      "features": [
+        "Specially designed handle",
+        "Safety lock",
+        "Anti-bulge base",
+        "Very efficient",
+        "Good grade rubber grip",
+        "100% copper motor"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "classic-mixer-grinder-750w-4-jars",
+      "name": "Classic Mixer Grinder 750W - 4 Jars",
+      "brand": "Rasoiya",
+      "category": "Small Appliances",
+      "subCategory": "Mixer Grinder",
+      "series": "Classic",
+      "material": "Stainless Steel jars",
+      "type": "single",
+      "variants": [
+        {
+          "label": "750 Watts, 4 SS Jars",
+          "watts": 750,
+          "jars": 4
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [
+        "ISI"
+      ],
+      "features": [
+        "Specially designed handle",
+        "Safety lock",
+        "Anti-bulge base",
+        "Very efficient",
+        "Good grade rubber grip",
+        "100% copper motor"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "hot-fresh-stainless-steel-hot-pot",
+      "name": "Hot Fresh Stainless Steel Hot-Pot",
+      "brand": "Rasoiya",
+      "category": "Hot Pots",
+      "subCategory": "Insulated Casserole",
+      "series": "Hot Fresh",
+      "material": "Stainless Steel, double wall PUF insulation",
+      "type": "single",
+      "variants": [
+        {
+          "label": "1000ml",
+          "capacityMl": 1000
+        },
+        {
+          "label": "2000ml",
+          "capacityMl": 2000
+        },
+        {
+          "label": "3000ml",
+          "capacityMl": 3000
+        },
+        {
+          "label": "4000ml",
+          "capacityMl": 4000
+        },
+        {
+          "label": "5000ml",
+          "capacityMl": 5000
+        }
+      ],
+      "warranty": null,
+      "certifications": [
+        "ISO Certified",
+        "Quality Assurance"
+      ],
+      "features": [
+        "Keeps food hot and fresh for long hours",
+        "Double wall PUF insulation",
+        "Rust proof",
+        "Sturdy handles for commercial use",
+        "Food grade stainless steel"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "smart-iron-750w",
+      "name": "Smart Iron 750W",
+      "brand": "Rasoiya",
+      "category": "Small Appliances",
+      "subCategory": "Iron Box",
+      "series": "Smart",
+      "material": "Non-stick coated black sole plate",
+      "type": "single",
+      "variants": [
+        {
+          "label": "750 Watts",
+          "watts": 750
+        }
+      ],
+      "warranty": "2 Years",
+      "certifications": [],
+      "features": [
+        "Non-stick coated black sole plate",
+        "Precision temperature control",
+        "Magic eye lamp indicator"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "plus-iron-750w",
+      "name": "Plus Iron 750W",
+      "brand": "Rasoiya",
+      "category": "Small Appliances",
+      "subCategory": "Iron Box",
+      "series": "Plus",
+      "material": "Lustrous chrome plated body",
+      "type": "single",
+      "variants": [
+        {
+          "label": "750 Watts",
+          "watts": 750
+        }
+      ],
+      "warranty": null,
+      "certifications": [
+        "ISI (IS 302-2-3)"
+      ],
+      "features": [
+        "Lustrous chrome plated body",
+        "Precision temperature control",
+        "Magic eye lamp indicator"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "instant-geyser-water-heater",
+      "name": "Instant Geyser Water Heater",
+      "brand": "Rasoiya",
+      "category": "Small Appliances",
+      "subCategory": "Water Heater",
+      "series": "",
+      "material": "Plastic body",
+      "type": "single",
+      "variants": [
+        {
+          "label": "Green"
+        },
+        {
+          "label": "Blue"
+        },
+        {
+          "label": "Grey"
+        }
+      ],
+      "warranty": "18 Months",
+      "certifications": [
+        "ISI-marked element and thermostat"
+      ],
+      "features": [
+        "Eco product"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "multipurpose-gas-trolley",
+      "name": "Multipurpose Gas Trolley",
+      "brand": "Rasoiya",
+      "category": "Accessories",
+      "subCategory": "Gas Trolley",
+      "series": "",
+      "material": "Plastic",
+      "type": "single",
+      "variants": [
+        {
+          "label": "100 kg capacity"
+        }
+      ],
+      "warranty": null,
+      "certifications": [],
+      "features": [],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    },
+    {
+      "id": "lpg-hose-pipe-1-5-meter",
+      "name": "LPG Hose Pipe 1.5 Meter",
+      "brand": "Rasoiya",
+      "category": "Accessories",
+      "subCategory": "LPG Hose Pipe",
+      "series": "",
+      "material": "Rubber, 3-layer steel wire reinforced",
+      "type": "single",
+      "variants": [
+        {
+          "label": "1.5 m"
+        }
+      ],
+      "warranty": null,
+      "certifications": [
+        "IS 9573",
+        "CM/L-0008558701"
+      ],
+      "features": [
+        "3 layer steel wire reinforced"
+      ],
+      "inductionCompatible": null,
+      "notes": null,
+      "price": null,
+      "mrp": null,
+      "images": [],
+      "inStock": true
+    }
+  ]
+}
